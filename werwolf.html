@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Werwolf – The LuKi Werwolf Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="seite">
+<a class="zurueck" href="rollenkarten.html">← Alle Rollenkarten</a>
+<header>
+<img class="logo" src="bilder/logo.png" alt="LuKi Jugendarbeit">
+<h1>Werwolf</h1>
+<p class="unter">Die Wölfe im Dunkeln</p>
+</header>
+<div class="raster">
+<article class="box rolle" style="--farbe:var(--rot)">
+<button class="bild" aria-label="Werwolf öffnen"><img src="bilder/rollen/werwolf.png" alt="Rollenkarte Werwolf" data-emoji="🐺"></button>
+<h2>Werwolf</h2>
+<p class="klick">Tippen für Details</p>
+<div class="details" hidden>
+<h2>Werwolf</h2>
+<p class="team">Team Werwölfe</p>
+<p>Bei Tag ein Dorfbewohner, bei Nacht ein Jäger.</p>
+<dl>
+<dt>Fähigkeit</dt><dd>Gemeinsam mit den anderen Wölfen wählst du jede Nacht ein Opfer.</dd>
+<dt>Wann</dt><dd>Nachts</dd>
+<dt>Ziel</dt><dd>Es gibt so viele Werwölfe wie Dorfbewohner.</dd>
+<dt>Tipp</dt><dd>Spiele unauffällig und lenke Verdacht um.</dd>
+</dl>
+</div>
+</article>
+<article class="box rolle" style="--farbe:var(--rot)">
+<button class="bild" aria-label="Urwolf öffnen"><img src="bilder/rollen/urwolf.png" alt="Rollenkarte Urwolf" data-emoji="🌕"></button>
+<h2>Urwolf</h2>
+<p class="klick">Tippen für Details</p>
+<div class="details" hidden>
+<h2>Urwolf</h2>
+<p class="team">Team Werwölfe</p>
+<p>Der Urwolf ist der Anführer des Rudels.</p>
+<dl>
+<dt>Fähigkeit</dt><dd>Einmal pro Spiel: Statt zu töten, verwandelst du das Opfer in einen Werwolf.</dd>
+<dt>Wann</dt><dd>Nachts, einmal</dd>
+<dt>Ziel</dt><dd>Die Werwölfe gewinnen.</dd>
+<dt>Tipp</dt><dd>Verwandle jemanden, dem das Dorf vertraut.</dd>
+</dl>
+</div>
+</article>
+<article class="box rolle" style="--farbe:var(--rot)">
+<button class="bild" aria-label="Einzelgänger-Wolf öffnen"><img src="bilder/rollen/einzelgaenger.png" alt="Rollenkarte Einzelgänger-Wolf" data-emoji="🐾"></button>
+<h2>Einzelgänger-Wolf</h2>
+<p class="klick">Tippen für Details</p>
+<div class="details" hidden>
+<h2>Einzelgänger-Wolf</h2>
+<p class="team">Team Werwölfe</p>
+<p>Er heult mit den Wölfen, traut aber keinem.</p>
+<dl>
+<dt>Fähigkeit</dt><dd>Du wirst wie ein Werwolf behandelt, gewinnst aber allein.</dd>
+<dt>Wann</dt><dd>Nachts</dd>
+<dt>Ziel</dt><dd>Du bist am Ende der letzte Überlebende.</dd>
+<dt>Tipp</dt><dd>Auch deine Rudelgefährten sind deine Gegner.</dd>
+</dl>
+</div>
+</article>
+</div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

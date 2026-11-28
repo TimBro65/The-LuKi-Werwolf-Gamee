@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helden – The LuKi Werwolf Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="seite">
+<a class="zurueck" href="rollenkarten.html">← Alle Rollenkarten</a>
+<header>
+<img class="logo" src="bilder/logo.png" alt="LuKi Jugendarbeit">
+<h1>Helden</h1>
+<p class="unter">Spezialrollen, die dem Dorf helfen</p>
+</header>
+<div class="raster">
+<article class="box rolle" style="--farbe:var(--gelb)">
+<button class="bild" aria-label="Seher öffnen"><img src="bilder/rollen/seher.png" alt="Rollenkarte Seher" data-emoji="🔮"></button>
+<h2>Seher</h2>
+<p class="klick">Tippen für Details</p>
+<div class="details" hidden>
+<h2>Seher</h2>
+<p class="team">Team Dorf</p>
+<p>Der Seher blickt in der Nacht in die Seele eines Mitspielers.</p>
+<dl>
+<dt>Fähigkeit</dt><dd>Wähle eine Person und erfahre, zu welchem Team sie gehört.</dd>
+<dt>Wann</dt><dd>Nachts</dd>
+<dt>Ziel</dt><dd>Das Dorf findet alle Werwölfe und den Saboteur.</dd>
+<dt>Tipp</dt><dd>Verrate dich nicht zu früh – die Werwölfe jagen dich.</dd>
+</dl>
+</div>
+</article>
+<article class="box rolle" style="--farbe:var(--gelb)">
+<button class="bild" aria-label="Beschützer öffnen"><img src="bilder/rollen/beschuetzer.png" alt="Rollenkarte Beschützer" data-emoji="🛡️"></button>
+<h2>Beschützer</h2>
+<p class="klick">Tippen für Details</p>
+<div class="details" hidden>
+<h2>Beschützer</h2>
+<p class="team">Team Dorf</p>
+<p>Der Beschützer wacht über das Dorf und hält den Wölfen die Tür zu.</p>
+<dl>
+<dt>Fähigkeit</dt><dd>Wähle eine Person: Sie kann in dieser Nacht nicht getötet werden. Dieselbe Person nicht zweimal hintereinander.</dd>
+<dt>Wann</dt><dd>Nachts</dd>
+<dt>Ziel</dt><dd>Das Dorf überlebt.</dd>
+<dt>Tipp</dt><dd>Beschütze dich nicht jede Nacht selbst.</dd>
+</dl>
+</div>
+</article>
+<article class="box rolle" style="--farbe:var(--gelb)">
+<button class="bild" aria-label="Jäger öffnen"><img src="bilder/rollen/jaeger.png" alt="Rollenkarte Jäger" data-emoji="🏹"></button>
+<h2>Jäger</h2>
+<p class="klick">Tippen für Details</p>
+<div class="details" hidden>
+<h2>Jäger</h2>
+<p class="team">Team Dorf</p>
+<p>Der Jäger gibt nie kampflos auf.</p>
+<dl>
+<dt>Fähigkeit</dt><dd>Wenn du ausscheidest, nimmst du sofort eine Person mit.</dd>
+<dt>Wann</dt><dd>Bei deinem Ausscheiden</dd>
+<dt>Ziel</dt><dd>Das Dorf gewinnt.</dd>
+<dt>Tipp</dt><dd>Zeige dich ruhig stark – die Wölfe fürchten deinen Schuss.</dd>
+</dl>
+</div>
+</article>
+</div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
